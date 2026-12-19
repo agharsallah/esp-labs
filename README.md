@@ -89,6 +89,7 @@ Libraries and compiled objects are shared across labs in the root `.pio/` (`libd
 | Sound | [S6 Sound games](labs/sound-lab-s6/README.md) | `sound-lab-s6` | bench, sound-kit | none |
 | Sound | [S7 Speaker](labs/sound-lab-s7/README.md) | `sound-lab-s7` | bench, sound-kit | none |
 | Sound | [S8 Voice FX](labs/sound-lab-s8/README.md) | `sound-lab-s8` | bench, sound-kit | none |
+| Sensors | [M1 Tilt](labs/sensors-lab-m1/README.md) | `sensors-lab-m1` | bench | none |
 
 ## License
 

@@ -648,6 +648,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sensors",
+      "title": "Sensors",
+      "labs": [
+        {
+          "id": "sensors-lab-m1",
+          "title": "M1 Tilt",
+          "path": "labs/sensors-lab-m1",
+          "buildable": true,
+          "envs": [
+            {
+              "name": "sensors-lab-m1",
+              "about": "M1 Tilt: an MPU6050 over I2C, WHO_AM_I check, accel to roll/pitch at 50 Hz."
+            }
+          ],
+          "kit": [
+            "bench"
+          ],
+          "apps": [],
+          "hostTests": []
+        }
+      ]
     }
   ]
 }
